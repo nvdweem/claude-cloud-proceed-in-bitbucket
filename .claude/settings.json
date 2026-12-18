@@ -1,4 +1,7 @@
 {
+  "enabledMcpjsonServers": [
+    "proxy"
+  ],
   "hooks": {
     "SessionStart": [
       {

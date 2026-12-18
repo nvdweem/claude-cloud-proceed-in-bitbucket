@@ -27,6 +27,9 @@ ROOT="${CLAUDE_PROJECT_DIR:-$(pwd)}"
 WS="$ROOT/workspace"
 LOG="$WS/.bootstrap.log"
 mkdir -p "$WS"
+# Tells the MCP proxy (.claude/mcp-proxy) that the clone and setup are finished.
+rm -f "$WS/.bootstrap.done"
+trap 'touch "$WS/.bootstrap.done"' EXIT
 log() { echo "[claude-cloud-proceed-in-bitbucket] $*" | tee -a "$LOG" >&2; }
 
 if [[ -z "${BB_URL:-}" ]]; then

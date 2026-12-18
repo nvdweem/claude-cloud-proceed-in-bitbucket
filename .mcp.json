@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "proxy": {
+      "command": "node",
+      "args": ["${CLAUDE_PROJECT_DIR:-.}/.claude/mcp-proxy/mcp-proxy.mjs"]
+    }
+  }
+}
